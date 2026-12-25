@@ -1,17 +1,17 @@
 
 /* =====================================================
-   BRIAN MAWEU | CTIC E-PORTFOLIO
-   Complete CSS Replacement
+   BRIAN MAWEU | CTIC ACADEMIC PORTFOLIO
+   COMPLETE RESPONSIVE DESIGN SYSTEM
 ===================================================== */
 
 :root {
   --navy: #101d35;
-  --navy-light: #1b2e4b;
+  --navy2: #1b2e4b;
   --blue: #2878e5;
   --blue-dark: #185eb9;
-  --blue-light: #eaf2ff;
+  --blue-pale: #eaf2ff;
   --white: #ffffff;
-  --background: #f3f5f9;
+  --bg: #f3f5f9;
   --text: #172033;
   --muted: #536074;
   --line: #e0e5ed;
@@ -32,7 +32,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--background);
+  background: var(--bg);
   color: var(--text);
   font-family: var(--body);
   font-size: 17px;
@@ -46,7 +46,7 @@ input {
 
 a {
   color: var(--blue);
-  text-underline-offset: 4px;
+  text-decoration: none;
 }
 
 img {
@@ -58,15 +58,14 @@ img {
   display: none !important;
 }
 
-
 /* =====================================================
    SIDEBAR
 ===================================================== */
 
 .sidebar {
   position: fixed;
-  z-index: 100;
   inset: 0 auto 0 0;
+  z-index: 100;
   display: flex;
   width: 270px;
   flex-direction: column;
@@ -74,6 +73,7 @@ img {
   overflow-y: auto;
   background: var(--navy);
   color: white;
+  transition: transform .25s ease;
 }
 
 .brand {
@@ -83,7 +83,6 @@ img {
   padding: 5px 3px 25px;
   border-bottom: 1px solid rgba(255,255,255,.13);
   color: white;
-  text-decoration: none;
 }
 
 .brand-mark {
@@ -162,7 +161,6 @@ img {
   color: #d7e0ed;
   font-size: 15px;
   font-weight: 600;
-  text-decoration: none;
   transition: .2s;
 }
 
@@ -225,9 +223,8 @@ img {
   color: white;
 }
 
-
 /* =====================================================
-   MAIN LAYOUT AND TOPBAR
+   MAIN LAYOUT
 ===================================================== */
 
 .main {
@@ -287,7 +284,7 @@ img {
   height: 37px;
   place-items: center;
   border-radius: 50%;
-  background: var(--blue-light);
+  background: var(--blue-pale);
   color: var(--navy);
   font-weight: 800;
 }
@@ -304,7 +301,7 @@ img {
 }
 
 .workspace {
-  width: min(1450px, 100%);
+  width: min(1450px,100%);
   min-height: calc(100vh - 76px);
   margin: auto;
   padding: 35px 40px 0;
@@ -347,7 +344,7 @@ img {
 .page-heading h1 {
   margin: 0;
   color: var(--navy);
-  font: 800 clamp(34px, 4vw, 48px)/1.2 var(--heading);
+  font: 800 clamp(34px,4vw,48px)/1.2 var(--heading);
   letter-spacing: -.04em;
 }
 
@@ -358,6 +355,44 @@ img {
   font-size: 18px;
 }
 
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.primary-btn,
+.secondary-btn {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 19px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: .2s;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: var(--blue);
+  color: white;
+}
+
+.primary-btn:hover {
+  background: var(--blue-dark);
+  color: white;
+}
+
+.secondary-btn {
+  border-color: #a6b9d3;
+  background: transparent;
+  color: inherit;
+}
+
+.secondary-btn:hover {
+  background: rgba(255,255,255,.1);
+}
 
 /* =====================================================
    DASHBOARD HERO
@@ -382,7 +417,7 @@ img {
 .welcome h1 {
   margin: 0 0 18px;
   color: white;
-  font: 800 clamp(36px, 5vw, 60px)/1.1 var(--heading);
+  font: 800 clamp(36px,5vw,60px)/1.1 var(--heading);
   letter-spacing: -.05em;
 }
 
@@ -401,42 +436,6 @@ img {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 25px;
-}
-
-.primary-btn,
-.secondary-btn {
-  display: inline-flex;
-  min-height: 46px;
-  align-items: center;
-  justify-content: center;
-  padding: 10px 19px;
-  border: 1px solid transparent;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: .2s;
-  cursor: pointer;
-}
-
-.primary-btn {
-  background: var(--blue);
-  color: white;
-}
-
-.primary-btn:hover {
-  background: var(--blue-dark);
-  color: white;
-}
-
-.secondary-btn {
-  border-color: #a6b9d3;
-  background: transparent;
-  color: inherit;
-}
-
-.secondary-btn:hover {
-  background: rgba(255,255,255,.1);
 }
 
 .welcome-image {
@@ -468,7 +467,6 @@ img {
   color: #c6d5e9;
   font-size: 13px;
 }
-
 
 /* =====================================================
    DASHBOARD STATISTICS
@@ -536,9 +534,8 @@ img {
   font-size: 12px;
 }
 
-
 /* =====================================================
-   PORTFOLIO OVERVIEW
+   OVERVIEW
 ===================================================== */
 
 .section-heading {
@@ -571,7 +568,6 @@ img {
   border-radius: 5px;
   background: white;
   color: var(--text);
-  text-decoration: none;
   transition: .2s;
 }
 
@@ -613,7 +609,7 @@ img {
   padding: 30px;
   border-left: 4px solid var(--blue);
   border-radius: 3px;
-  background: var(--blue-light);
+  background: var(--blue-pale);
 }
 
 .callout h2 {
@@ -632,9 +628,8 @@ img {
   font: 800 65px var(--heading);
 }
 
-
 /* =====================================================
-   ABOUT ME
+   ABOUT
 ===================================================== */
 
 .about-layout {
@@ -711,7 +706,6 @@ img {
 .content-panel p {
   color: #354156;
 }
-
 
 /* =====================================================
    LEARNING JOURNEY
@@ -926,7 +920,7 @@ img {
   padding: 27px;
   border-left: 4px solid var(--blue);
   border-radius: 4px;
-  background: #eaf2ff;
+  background: var(--blue-pale);
 }
 
 .journey-reflection h2 {
@@ -940,7 +934,6 @@ img {
   color: #35445a;
   line-height: 1.9;
 }
-
 
 /* =====================================================
    COURSE UNITS
@@ -1022,7 +1015,7 @@ img {
 }
 
 .unit-control:hover {
-  background: var(--blue-light);
+  background: var(--blue-pale);
 }
 
 .unit-accordion {
@@ -1127,7 +1120,7 @@ img {
   height: 33px;
   place-items: center;
   border-radius: 50%;
-  background: var(--blue-light);
+  background: var(--blue-pale);
   color: var(--blue);
   font-size: 23px;
 }
@@ -1248,7 +1241,6 @@ img {
   color: white;
   font: 600 18px/1.65 var(--heading);
 }
-
 
 /* =====================================================
    LEARNING EVIDENCE
@@ -1396,12 +1388,6 @@ img {
   color: white;
   font-size: 13px;
   font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.evidence-actions .primary-btn:hover {
-  background: var(--blue-dark);
 }
 
 .evidence-actions .download-link {
@@ -1421,14 +1407,13 @@ img {
   color: var(--navy);
 }
 
-
 /* =====================================================
    WEEKLY REFLECTIONS
 ===================================================== */
 
 .reflection-guidance {
   margin-bottom: 25px;
-  padding: 20px 23px;
+  padding: 23px;
   border: 1px solid #c9dcf7;
   border-radius: 5px;
   background: #edf4ff;
@@ -1437,46 +1422,67 @@ img {
 .reflection-guidance h2 {
   margin: 0;
   color: var(--navy);
-  font: 800 24px var(--heading);
+  font: 800 25px var(--heading);
 }
 
 .reflection-guidance p {
-  margin: 5px 0 0;
+  margin: 7px 0 0;
+  color: #35445a;
   font-size: 15px;
+  line-height: 1.85;
 }
 
 .reflection-list {
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));
-  gap: 17px;
+  gap: 20px;
+  align-items: stretch;
 }
 
 .reflection-card {
-  padding: 23px;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 25px;
   border: 1px solid var(--line);
   border-left: 4px solid var(--blue);
-  border-radius: 4px;
+  border-radius: 5px;
   background: white;
+  transition: .2s;
+}
+
+.reflection-card:hover {
+  border-color: #a8c5ed;
+  box-shadow: 0 7px 24px rgba(24,51,92,.07);
 }
 
 .reflection-card > span {
   color: var(--blue);
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: .15em;
+  letter-spacing: .14em;
 }
 
 .reflection-card h3 {
-  margin: 8px 0;
+  margin: 12px 0;
   color: var(--navy);
-  font: 800 20px var(--heading);
+  font: 800 21px/1.45 var(--heading);
 }
 
 .reflection-card p {
-  color: var(--muted);
+  margin: 0 0 14px;
+  color: #455268;
   font-size: 15px;
+  line-height: 1.85;
 }
 
+.reflection-card p:last-child {
+  margin-bottom: 0;
+}
+
+.reflection-card p strong {
+  color: #142847;
+}
 
 /* =====================================================
    TEACHING PRACTICE
@@ -1499,6 +1505,7 @@ img {
 
 .practice-hero h2 {
   margin: 0 0 5px;
+  color: white;
   font: 800 27px var(--heading);
 }
 
@@ -1544,7 +1551,6 @@ img {
   font-size: 15px;
 }
 
-
 /* =====================================================
    REFERENCES
 ===================================================== */
@@ -1584,7 +1590,6 @@ img {
   color: var(--muted);
 }
 
-
 /* =====================================================
    FOOTER
 ===================================================== */
@@ -1618,73 +1623,8 @@ img {
   text-align: right;
 }
 
-
 /* =====================================================
-   OLD PDF MODAL - COMPATIBILITY
-===================================================== */
-
-.document-modal {
-  width: min(1050px,calc(100% - 30px));
-  max-width: none;
-  padding: 0;
-  border: 0;
-  border-radius: 7px;
-  box-shadow: 0 25px 80px rgba(0,0,0,.3);
-}
-
-.document-modal::backdrop {
-  background: rgba(9,22,42,.75);
-  backdrop-filter: blur(3px);
-}
-
-.modal-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 18px 23px;
-  border-bottom: 1px solid var(--line);
-}
-
-.modal-header h2 {
-  margin: 0;
-  color: var(--navy);
-  font: 800 23px var(--heading);
-}
-
-.modal-header button {
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: white;
-  color: var(--navy);
-  font-size: 27px;
-  cursor: pointer;
-}
-
-.document-modal iframe {
-  display: block;
-  width: 100%;
-  height: min(70vh,700px);
-  border: 0;
-  background: #eee;
-}
-
-.modal-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  padding: 15px 20px;
-}
-
-.modal-actions .secondary-btn {
-  border-color: var(--blue);
-  color: var(--blue);
-}
-
-
-/* =====================================================
-   ACCESSIBILITY
+   ACCESSIBILITY AND FOCUS
 ===================================================== */
 
 button:focus-visible,
@@ -1703,7 +1643,6 @@ input:focus-visible {
     transition-duration: .01ms !important;
   }
 }
-
 
 /* =====================================================
    TABLET
@@ -1729,7 +1668,6 @@ input:focus-visible {
 
 }
 
-
 /* =====================================================
    MOBILE
 ===================================================== */
@@ -1738,7 +1676,6 @@ input:focus-visible {
 
   .sidebar {
     transform: translateX(-100%);
-    transition: transform .25s ease;
     box-shadow: 10px 0 30px rgba(0,0,0,.12);
   }
 
@@ -1856,7 +1793,6 @@ input:focus-visible {
 
 }
 
-
 /* =====================================================
    SMALL MOBILE
 ===================================================== */
@@ -1897,12 +1833,9 @@ input:focus-visible {
     align-items: flex-start;
   }
 
-  .modal-actions {
-    flex-direction: column;
-  }
-
-  .modal-actions a {
-    width: 100%;
+  .unit-control {
+    font-size: 12px;
+    white-space: nowrap;
   }
 
 }
